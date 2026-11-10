@@ -1,0 +1,12 @@
+{
+  "name": "fantasy-football-hub",
+  "version": "0.1.0",
+  "private": true,
+  "type": "commonjs",
+  "engines": { "node": ">=22.8" },
+  "scripts": {
+    "test": "node --test --experimental-test-coverage --test-coverage-include=rules/** --test-coverage-include=ingest/** --test-coverage-branches=100 --test-coverage-lines=100 --test-coverage-functions=100 \"tests/**/*.test.js\"",
+    "smoke:sleeper": "node tools/smoke_sleeper.js",
+    "capture:sleeper": "node tools/capture_sleeper.js"
+  }
+}
