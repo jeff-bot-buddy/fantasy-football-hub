@@ -60,7 +60,27 @@ def ff(sums):
     p=sums
     return dict(efg=(p['fgm']+0.5*p['tpm'])/max(p['fga'],1),tov=p['to']/max(p['fga']-p['orb']+p['to']+0.475*p['ft'],1),orb=p['orb']/max(p['orb']+p['opp_drb'],1),ftr=p['ft']/max(p['fga'],1))
 PRIOR=8
+pending=[];curd=None
+def flush():
+    for (g,s,d,bx) in pending: apply(g,s,d,bx)
+    pending.clear()
+def apply(g,s,d,bx):
+    a_id,h_id=g['away_id'],g['home_id'];ka=(s,a_id);kh=(s,h_id)
+    for k,tid in((ka,a_id),(kh,h_id)): last[k]=dt.date.fromisoformat(d) if True else None
+    for k in(ka,kh): acc[k]['n']+=1
+    if bx:
+        ba,bh=bx
+        for k,own,opp in((ka,ba,bh),(kh,bh,ba)):
+            t=acc[k];L=LG[s]
+            o=dict(own);o['opp_drb']=opp['drb'];fo=ff(o)
+            od=dict(opp);od['opp_drb']=own['drb'];fd=ff(od)
+            for f in fo: t['off_'+f]+=fo[f];L['off_'+f]+=fo[f]
+            for f in fd: t['def_'+f]+=fd[f];L['def_'+f]+=fd[f]
+            L['n']+=1
+        # NOTE acc[k]['n'] counts all games; box sums only games with box -> use separate counter
+        for k in(ka,kh): acc[k]['nb']+=1
 for g in games:
+    if g['slate']!=curd: flush();curd=g['slate']
     d=g['slate'];s=season_of(d);a_id,h_id=g['away_id'],g['home_id']
     ka=(s,a_id);kh=(s,h_id)
     sm=sumf(g['id']);bx=None
@@ -119,20 +139,8 @@ for g in games:
                     m0=f['m0'],t0=f['t0'],rank_h=S[h]['RankAdjEM'],rank_a=S[a]['RankAdjEM'],preseason=S[h].get('Preseason'),
                     gp_h=acc[kh]['n'],fav_h=pc.get('fav_open_h') if book=='DK' and 'fav_h' not in pc else pc.get('fav_h'),gp_a=acc[ka]['n'],rest_h=rest(kh),rest_a=rest(ka),stat_h=ph,stat_a=pa)
                 rows.append(r)
-    # update histories AFTER building features
-    for k,tid in((ka,a_id),(kh,h_id)): last[k]=dt.date.fromisoformat(d) if True else None
-    for k in(ka,kh): acc[k]['n']+=1
-    if bx:
-        ba,bh=bx
-        for k,own,opp in((ka,ba,bh),(kh,bh,ba)):
-            t=acc[k];L=LG[s]
-            o=dict(own);o['opp_drb']=opp['drb'];fo=ff(o)
-            od=dict(opp);od['opp_drb']=own['drb'];fd=ff(od)
-            for f in fo: t['off_'+f]+=fo[f];L['off_'+f]+=fo[f]
-            for f in fd: t['def_'+f]+=fd[f];L['def_'+f]+=fd[f]
-            L['n']+=1
-        # NOTE acc[k]['n'] counts all games; box sums only games with box -> use separate counter
-        for k in(ka,kh): acc[k]['nb']+=1
+    pending.append((g,s,d,bx))
+flush()
 print(collections.Counter((r['season'],r['book']) for r in rows))
 print(len(games),'final games;',len(rows),'rows with KP+DK line; drops',dict(drop))
 json.dump(rows,gzip.open('data/dataset.json.gz','wt'))

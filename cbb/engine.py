@@ -63,13 +63,13 @@ def fit_ols(Z, y, pen):
     A = np.column_stack([np.ones(len(y)), Z]); pe = np.concatenate([[0.0], pen])
     return np.linalg.solve(A.T @ A + np.diag(pe) + 1e-9 * np.eye(A.shape[1]), A.T @ y)
 def pav(x, y):
-    """isotonic (increasing) regression of y on x; returns (xs_sorted_unique, fitted) step function."""
-    o = np.argsort(x, kind='stable'); xs = x[o]; ys = y[o].astype(float)
+    """isotonic (increasing) regression of y on x (tied x pooled first); returns (block_xmax, block_value)."""
+    ux, inv = np.unique(x, return_inverse=True); sy = np.bincount(inv, weights=y.astype(float)); cn = np.bincount(inv).astype(float)
     blocks = []  # [sum, count, xmax]
-    for xv, yv in zip(xs, ys):
-        blocks.append([yv, 1, xv])
+    for xv, s_, c_ in zip(ux, sy, cn):
+        blocks.append([s_, c_, xv])
         while len(blocks) > 1 and blocks[-2][0] / blocks[-2][1] >= blocks[-1][0] / blocks[-1][1]:
-            s, c, xm = blocks.pop(); blocks[-1][0] += s; blocks[-1][1] += c; blocks[-1][2] = xm
+            s2, c2, xm = blocks.pop(); blocks[-1][0] += s2; blocks[-1][1] += c2; blocks[-1][2] = xm
     return np.array([b[2] for b in blocks]), np.array([b[0] / b[1] for b in blocks])
 def iso_pred(model, xq):
     xm, v = model; idx = np.searchsorted(xm, xq, side='left'); return v[np.clip(idx, 0, len(v) - 1)]
@@ -221,7 +221,7 @@ if __name__ == '__main__':
         pr = out['hyp'][h].get('S2' if smp == 'A' else 'ALL')['primary']
         print(h, {k: round(v, 5) if isinstance(v, float) else v for k, v in pr.items()}, flush=True)
     key = 'S2' if smp == 'A' else 'ALL'
-    ps = np.array([out['hyp'][h][key]['primary']['p'] for h in HYP])  # one-sided; ho, b = holm(ps), bh(ps)
+    ps = np.array([out['hyp'][h][key]['primary']['p'] for h in HYP]); ho, b = holm(ps), bh(ps)  # one-sided p
     for h, a, c in zip(HYP, ho, b): out['hyp'][h]['holm_p'] = float(a); out['hyp'][h]['bh_q'] = float(c)
     # baseline sanity (pre-reg E.i): Nov 3-28 2026 (A only)
     if smp == 'A':
