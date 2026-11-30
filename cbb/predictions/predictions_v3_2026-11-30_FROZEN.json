@@ -1,0 +1,440 @@
+{
+ "captured_utc": "2026-11-30T13:34:36.355304+00:00",
+ "kenpom_data_through": "Sunday, November 29",
+ "note": "Predictions frozen before first tip (17:00Z). DK lines are the morning ESPN/DraftKings lines at capture time, not closing.",
+ "params": {
+  "blend_total": [
+   7.122916089778306,
+   0.03897695252510427,
+   0.9153638259971056
+  ],
+  "hca": 2.7422929331094963,
+  "k_market": 0.14729553399597475,
+  "k_model": 0.1386938690923705,
+  "lam": 0.9867841639445151,
+  "model_total": [
+   4.2476108059477795,
+   0.9737131292173233
+  ],
+  "slope": 1.1677507504131788
+ },
+ "predictions": [
+  {
+   "away": "Southwestern Adventist Knights",
+   "dk": {
+    "ml_away": null,
+    "ml_home": null,
+    "provider": null,
+    "spread_home": null,
+    "total": null
+   },
+   "home": "Texas A&M-Corpus Christi Islanders",
+   "id": "401925100",
+   "model": false,
+   "neutral": false,
+   "reason": "non-D1 / no KenPom rating",
+   "status": "STATUS_SCHEDULED",
+   "tip_utc": "2026-11-30T17:00Z"
+  },
+  {
+   "away": "Rider Broncs",
+   "dk": {
+    "ml_away": "OFF",
+    "ml_home": "OFF",
+    "provider": "DraftKings",
+    "spread_home": -44.5,
+    "total": 138.5
+   },
+   "fair_ml_away": 19900,
+   "fair_ml_home": -19900,
+   "hca_mult": 1.0,
+   "home": "UConn Huskies",
+   "id": "401920687",
+   "kenpom_fm": {
+    "away": 53,
+    "home": 87,
+    "hwp": 100
+   },
+   "loc": "Home",
+   "model": true,
+   "neutral": false,
+   "orient_reversed": false,
+   "p_home": 0.9985,
+   "pm_model": 38.3,
+   "pred_margin_home": 43.9,
+   "pred_spread_home": -43.9,
+   "pred_total": 139.4,
+   "pt_model": 140.9,
+   "source": "market-anchored (DK line; KenPom model weight fitted ~0)",
+   "status": "STATUS_SCHEDULED",
+   "tip_utc": "2026-11-30T23:30Z"
+  },
+  {
+   "away": "Florida A&M Rattlers",
+   "dk": {
+    "ml_away": "OFF",
+    "ml_home": "OFF",
+    "provider": "DraftKings",
+    "spread_home": -25.5,
+    "total": 155.5
+   },
+   "fair_ml_away": 4071,
+   "fair_ml_home": -4071,
+   "hca_mult": 1.0,
+   "home": "Kennesaw State Owls",
+   "id": "401926789",
+   "kenpom_fm": {
+    "away": 66,
+    "home": 86,
+    "hwp": 96
+   },
+   "loc": "Home",
+   "model": true,
+   "neutral": false,
+   "orient_reversed": false,
+   "p_home": 0.976,
+   "pm_model": 21.6,
+   "pred_margin_home": 25.2,
+   "pred_spread_home": -25.2,
+   "pred_total": 155.5,
+   "pt_model": 155.3,
+   "source": "market-anchored (DK line; KenPom model weight fitted ~0)",
+   "status": "STATUS_SCHEDULED",
+   "tip_utc": "2026-12-01T00:00Z"
+  },
+  {
+   "away": "Central Penn Knights",
+   "dk": {
+    "ml_away": null,
+    "ml_home": null,
+    "provider": null,
+    "spread_home": null,
+    "total": null
+   },
+   "home": "Coppin State Eagles",
+   "id": "401925633",
+   "model": false,
+   "neutral": false,
+   "reason": "non-D1 / no KenPom rating",
+   "status": "STATUS_SCHEDULED",
+   "tip_utc": "2026-12-01T00:00Z"
+  },
+  {
+   "away": "Hartwick Hawks",
+   "dk": {
+    "ml_away": null,
+    "ml_home": null,
+    "provider": null,
+    "spread_home": null,
+    "total": null
+   },
+   "home": "Loyola Maryland Greyhounds",
+   "id": "401921267",
+   "model": false,
+   "neutral": false,
+   "reason": "non-D1 / no KenPom rating",
+   "status": "STATUS_SCHEDULED",
+   "tip_utc": "2026-12-01T00:00Z"
+  },
+  {
+   "away": "Binghamton Bearcats",
+   "dk": {
+    "ml_away": "+130",
+    "ml_home": "-155",
+    "provider": "DraftKings",
+    "spread_home": -3.5,
+    "total": 136.5
+   },
+   "fair_ml_away": 166,
+   "fair_ml_home": -166,
+   "hca_mult": 1.0,
+   "home": "Fairleigh Dickinson Knights",
+   "id": "401911280",
+   "kenpom_fm": {
+    "away": 67,
+    "home": 69,
+    "hwp": 57
+   },
+   "loc": "Home",
+   "model": true,
+   "neutral": false,
+   "orient_reversed": false,
+   "p_home": 0.6245,
+   "pm_model": 2.8,
+   "pred_margin_home": 3.5,
+   "pred_spread_home": -3.5,
+   "pred_total": 137.3,
+   "pt_model": 133.8,
+   "source": "market-anchored (DK line; KenPom model weight fitted ~0)",
+   "status": "STATUS_SCHEDULED",
+   "tip_utc": "2026-12-01T00:00Z"
+  },
+  {
+   "away": "Champion Christian Tigers",
+   "dk": {
+    "ml_away": null,
+    "ml_home": null,
+    "provider": null,
+    "spread_home": null,
+    "total": null
+   },
+   "home": "McNeese Cowboys",
+   "id": "401929596",
+   "model": false,
+   "neutral": false,
+   "reason": "non-D1 / no KenPom rating",
+   "status": "STATUS_SCHEDULED",
+   "tip_utc": "2026-12-01T00:30Z"
+  },
+  {
+   "away": "Southeast Missouri State Redhawks",
+   "dk": {
+    "ml_away": "+1700",
+    "ml_home": "-4500",
+    "provider": "DraftKings",
+    "spread_home": -20.5,
+    "total": 150.5
+   },
+   "fair_ml_away": 1968,
+   "fair_ml_home": -1968,
+   "hca_mult": 1.0,
+   "home": "Wichita State Shockers",
+   "id": "401919034",
+   "kenpom_fm": {
+    "away": 65,
+    "home": 88,
+    "hwp": 98
+   },
+   "loc": "Home",
+   "model": true,
+   "neutral": false,
+   "orient_reversed": false,
+   "p_home": 0.9516,
+   "pm_model": 26.4,
+   "pred_margin_home": 20.2,
+   "pred_spread_home": -20.2,
+   "pred_total": 150.9,
+   "pt_model": 154.7,
+   "source": "market-anchored (DK line; KenPom model weight fitted ~0)",
+   "status": "STATUS_SCHEDULED",
+   "tip_utc": "2026-12-01T00:30Z"
+  },
+  {
+   "away": "Lindenwood Lions",
+   "dk": {
+    "ml_away": "+280",
+    "ml_home": "-355",
+    "provider": "DraftKings",
+    "spread_home": -7.5,
+    "total": 140.5
+   },
+   "fair_ml_away": 297,
+   "fair_ml_home": -297,
+   "hca_mult": 1.0,
+   "home": "Missouri State Bears",
+   "id": "401928625",
+   "kenpom_fm": {
+    "away": 65,
+    "home": 73,
+    "hwp": 77
+   },
+   "loc": "Home",
+   "model": true,
+   "neutral": false,
+   "orient_reversed": false,
+   "p_home": 0.7484,
+   "pm_model": 8.9,
+   "pred_margin_home": 7.4,
+   "pred_spread_home": -7.4,
+   "pred_total": 141.1,
+   "pt_model": 138.6,
+   "source": "market-anchored (DK line; KenPom model weight fitted ~0)",
+   "status": "STATUS_SCHEDULED",
+   "tip_utc": "2026-12-01T01:00Z"
+  },
+  {
+   "away": "Washington State Cougars",
+   "dk": {
+    "ml_away": "+410",
+    "ml_home": "-550",
+    "provider": "DraftKings",
+    "spread_home": -10.5,
+    "total": 156.5
+   },
+   "fair_ml_away": 460,
+   "fair_ml_home": -460,
+   "hca_mult": 1.0,
+   "home": "Murray State Racers",
+   "id": "401927383",
+   "kenpom_fm": {
+    "away": 74,
+    "home": 82,
+    "hwp": 76
+   },
+   "loc": "Home",
+   "model": true,
+   "neutral": false,
+   "orient_reversed": false,
+   "p_home": 0.8214,
+   "pm_model": 9.1,
+   "pred_margin_home": 10.4,
+   "pred_spread_home": -10.4,
+   "pred_total": 156.5,
+   "pt_model": 156.2,
+   "source": "market-anchored (DK line; KenPom model weight fitted ~0)",
+   "status": "STATUS_SCHEDULED",
+   "tip_utc": "2026-12-01T01:00Z"
+  },
+  {
+   "away": "Montana State Bobcats",
+   "dk": {
+    "ml_away": "-205",
+    "ml_home": "+170",
+    "provider": "DraftKings",
+    "spread_home": 4.5,
+    "total": 146.5
+   },
+   "fair_ml_away": -192,
+   "fair_ml_home": 192,
+   "hca_mult": 1.0,
+   "home": "South Dakota Coyotes",
+   "id": "401925881",
+   "kenpom_fm": {
+    "away": 79,
+    "home": 72,
+    "hwp": 27
+   },
+   "loc": "Home",
+   "model": true,
+   "neutral": false,
+   "orient_reversed": false,
+   "p_home": 0.3421,
+   "pm_model": -9.0,
+   "pred_margin_home": -4.4,
+   "pred_spread_home": 4.4,
+   "pred_total": 147.1,
+   "pt_model": 151.0,
+   "source": "market-anchored (DK line; KenPom model weight fitted ~0)",
+   "status": "STATUS_SCHEDULED",
+   "tip_utc": "2026-12-01T01:00Z"
+  },
+  {
+   "away": "Western Illinois Leathernecks",
+   "dk": {
+    "ml_away": "OFF",
+    "ml_home": "OFF",
+    "provider": "DraftKings",
+    "spread_home": -13.5,
+    "total": 135.5
+   },
+   "fair_ml_away": 712,
+   "fair_ml_home": -712,
+   "hca_mult": 1.0,
+   "home": "Houston Christian Huskies",
+   "id": "401924954",
+   "kenpom_fm": {
+    "away": 62,
+    "home": 74,
+    "hwp": 86
+   },
+   "loc": "Home",
+   "model": true,
+   "neutral": false,
+   "orient_reversed": false,
+   "p_home": 0.8768,
+   "pm_model": 14.2,
+   "pred_margin_home": 13.3,
+   "pred_spread_home": -13.3,
+   "pred_total": 136.5,
+   "pt_model": 136.7,
+   "source": "market-anchored (DK line; KenPom model weight fitted ~0)",
+   "status": "STATUS_SCHEDULED",
+   "tip_utc": "2026-12-01T01:00Z"
+  },
+  {
+   "away": "Peru State PERU STATE",
+   "dk": {
+    "ml_away": null,
+    "ml_home": null,
+    "provider": null,
+    "spread_home": null,
+    "total": null
+   },
+   "home": "Kansas City Roos",
+   "id": "401921010",
+   "model": false,
+   "neutral": false,
+   "reason": "non-D1 / no KenPom rating",
+   "status": "STATUS_SCHEDULED",
+   "tip_utc": "2026-12-01T01:00Z"
+  },
+  {
+   "away": "Chicago State Cougars",
+   "dk": {
+    "ml_away": "+310",
+    "ml_home": "-395",
+    "provider": "DraftKings",
+    "spread_home": -8.5,
+    "total": 132.5
+   },
+   "fair_ml_away": 344,
+   "fair_ml_home": -344,
+   "hca_mult": 1.0,
+   "home": "Evansville Purple Aces",
+   "id": "401919737",
+   "kenpom_fm": {
+    "away": 64,
+    "home": 72,
+    "hwp": 77
+   },
+   "loc": "Home",
+   "model": true,
+   "neutral": false,
+   "orient_reversed": false,
+   "p_home": 0.7748,
+   "pm_model": 8.1,
+   "pred_margin_home": 8.4,
+   "pred_spread_home": -8.4,
+   "pred_total": 133.6,
+   "pt_model": 134.6,
+   "source": "market-anchored (DK line; KenPom model weight fitted ~0)",
+   "status": "STATUS_SCHEDULED",
+   "tip_utc": "2026-12-01T01:00Z"
+  },
+  {
+   "away": "Montana Grizzlies",
+   "dk": {
+    "ml_away": "+2000",
+    "ml_home": "-6500",
+    "provider": "DraftKings",
+    "spread_home": -22.5,
+    "total": 141.5
+   },
+   "fair_ml_away": 2632,
+   "fair_ml_home": -2632,
+   "hca_mult": 1.0,
+   "home": "Arizona State Sun Devils",
+   "id": "401921735",
+   "kenpom_fm": {
+    "away": 63,
+    "home": 79,
+    "hwp": 93
+   },
+   "loc": "Home",
+   "model": true,
+   "neutral": false,
+   "orient_reversed": false,
+   "p_home": 0.9634,
+   "pm_model": 18.0,
+   "pred_margin_home": 22.2,
+   "pred_spread_home": -22.2,
+   "pred_total": 142.2,
+   "pt_model": 141.9,
+   "source": "market-anchored (DK line; KenPom model weight fitted ~0)",
+   "status": "STATUS_SCHEDULED",
+   "tip_utc": "2026-12-01T02:00Z"
+  }
+ ],
+ "slate": "NCAAM 2026-11-30 (ET)",
+ "version": "v3"
+}
